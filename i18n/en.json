@@ -1,0 +1,15 @@
+{
+  "bar.tooltip": "Notifications",
+  "title": "Notifications",
+  "dnd": "DND",
+  "clearAll": "Clear",
+  "search.placeholder": "Search notifications",
+  "empty.title": "No notifications yet",
+  "empty.body": "Past notifications collect here.",
+  "empty.search": "Nothing matches",
+  "copied": "Copied",
+  "time.now": "now",
+  "time.minutes": "%1m",
+  "time.hours": "%1h",
+  "time.days": "%1d"
+}

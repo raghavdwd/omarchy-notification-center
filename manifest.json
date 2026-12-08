@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "async.notification-center",
+  "name": "Notification Center",
+  "version": "1.0.0",
+  "author": "async",
+  "license": "MIT",
+  "description": "Notification history in the Omarchy bar: keep, search and clear past notifications.",
+  "kinds": ["bar-widget"],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Notification Center",
+    "description": "A bell with an unread badge, and a panel of past notifications you can search, dismiss and clear.",
+    "category": "Status",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "maxEntries": 500,
+      "showBadge": true
+    },
+    "schema": [
+      {
+        "key": "maxEntries",
+        "type": "integer",
+        "label": "Maximum notifications shown",
+        "min": 50,
+        "max": 5000,
+        "step": 50,
+        "defaultValue": 500
+      },
+      {
+        "key": "showBadge",
+        "type": "boolean",
+        "label": "Show the unread badge on the bell",
+        "defaultValue": true
+      }
+    ]
+  }
+}
